@@ -6,7 +6,7 @@
 
 biography:
   - >-
-    My name is Hüseyin Özgür Kamalı and currently I am a first year M.Sc. student in Computer Science at
+    My name is Huseyin Ozgur Kamali and currently I am a first year M.Sc. student in Computer Science at
     [Bilkent University](https://w3.cs.bilkent.edu.tr) under the supervision of
     [Dr. Eray Tuzun](https://scholar.google.com/citations?hl=en&user=D4jovncAAAAJ&view_op=list_works&sortby=pubdate) in the
     [BILSEN](https://bilsen.cs.bilkent.edu.tr) research group. Before that, I
@@ -19,8 +19,8 @@ biography:
     [ANLAM-NET Lab](https://anlamnet.ankara.edu.tr/en/mainpage/) of Ankara University. I joined BILSEN in June 2025 while I was still an
     undergraduate. Currently, I lead BILSEN's industrial case studies with
     [Turkish Airlines](https://www.turkishairlines.com/en-int/) and [Fibabanka](https://www.fibabanka.com.tr/en)
-    and I mentor three undergraduate researchers who work with me on agent skills for code review, tangled line
-    localization and GUI bug detection with multi-agent systems.
+    and I mentor four undergraduate researchers who work with me. One of them works on agent skills for code review,
+    two on tangled line localization and one on GUI bug detection with multi-agent systems at Turkish Airlines.
 
 # Highlighted box under the biography. Set `notice:` to an empty value to hide it.
 notice_icon: "fa-solid fa-bullhorn"
@@ -41,7 +41,7 @@ research:
 research_topics:
   - name: "Agentic code review"
     papers:
-      - label: "JSS (under review)"
+      - label: "Preprint"
         url: "https://arxiv.org/abs/2605.17548"
       - label: "JAWs 2 @ ASE'26"
         url: "/files/do-agent-skills-improve-agentic-code-review.pdf"

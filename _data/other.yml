@@ -5,19 +5,18 @@
   items:
     - label: "2nd Rank Graduate, Ankara University (2026)"
       text: "Graduated 2nd in the Department of Software Engineering ([certificate](/files/ankara-university-certificate-of-achievement.pdf))."
-    - label: "TEKNOFEST 2024 Finalist"
-      text: "Reached the final stage with ArticleChain, a blockchain-based decentralized academic publishing platform."
 
 - group: "Research Grants and Projects"
+  note: "As an undergraduate I could not hold grants myself, so these projects are under the names of my PIs. I wrote or co-wrote each proposal and worked on the funded projects."
   items:
-    - label: "TUBITAK 1005 (126E749, 2026, accepted)"
-      text: "Wrote the proposal of Dr. Eray Tuzun's project on an on-premise AI-supported code review platform that covers the whole pull request lifecycle."
+    - label: "TUBITAK 1005 (126E749, 2026 - Present)"
+      text: "Wrote the proposal of Dr. Eray Tuzun's project on an on-premise AI-supported code review platform. The proposal builds on our vision paper and covers the whole pull request lifecycle (pull request creation, augmentation, reviewer selection, AI-assisted review and retrospective)."
     - label: "TUBITAK 1001 (125E371, 2026 - Present)"
-      text: "Scholarship holder in the project *AI-Assisted Bug Reporting and Validity Analysis*."
+      text: "Scholarship holder in the project *AI-Assisted Bug Reporting and Validity Analysis*, where I work on LLM-based bug report generation and validity assessment for issue trackers."
     - label: "TUBITAK 1005 (125E350, 2025 - 2026)"
-      text: "Contributed to the proposal of a funded project on a human voice-based feedback analysis system."
+      text: "Co-wrote the proposal of Dr. Murat Karakus's funded project on a human voice-based feedback analysis system with LLMs and worked on the development of the system."
     - label: "Ankara University BAP (FLO-2025-3966, 2025 - 2026)"
-      text: "Funding to set up the feedback analysis platform at Ankara University."
+      text: "Co-wrote the proposal of Dr. Murat Karakus's project that funded the deployment of the feedback analysis platform at Ankara University."
 
 - group: "Academic Service"
   items:

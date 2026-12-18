@@ -1,10 +1,11 @@
 # Experience page (/experience/). Each group is a heading; entries are newest first.
-# summary and bullets accept Markdown links.
+# summary and bullets accept Markdown links. logo: file in /images/logos/ (optional).
 
 - group: "Research Experience"
   entries:
     - title: "Graduate Researcher"
       org: "BILSEN Research Group, Bilkent University"
+      logo: "bilsen.png"
       url: "https://bilsen.cs.bilkent.edu.tr"
       location: "Ankara, Turkey"
       dates: "Jun 2025 - Present"
@@ -17,11 +18,12 @@
         - "Leading the group's industry collaborations with Turkish Airlines and Fibabanka and designing industrial case studies that empirically evaluate LLM-based tools for code review, GUI testing and requirement elicitation."
         - "Wrote the funded TUBITAK 1005 proposal (126E749) of Dr. Tuzun's project on an AI-supported code review platform that builds on our vision paper on the future of code review."
         - "Worked on fine-tuning LLMs to classify pull request-issue alignment, agent skills for agentic code review, localizing tangled lines with LLMs, an industrial case study of a custom code analysis tool and the vision paper."
-        - "Mentoring a senior design project team in the department and three undergraduate researchers who work with me on agent skills for code review, tangled line localization and GUI bug detection."
+        - "Mentoring a senior design project team in the department and four undergraduate researchers in writing their research papers (one on agent skills for code review, two on tangled line localization and one on GUI bug detection at Turkish Airlines)."
         - "Reviewing submissions to ICSE 2025, ICSE 2026, FSE 2026 and ESEM 2026 as a sub-reviewer with Dr. Tuzun and reviewing group members' papers before submission."
 
     - title: "Undergraduate Researcher"
       org: "ANLAM-NET Research Lab, Ankara University"
+      logo: "anlam-net.png"
       url: "https://anlamnet.ankara.edu.tr/en/mainpage/"
       location: "Ankara, Turkey"
       dates: "Sep 2024 - Jun 2026"
@@ -29,12 +31,13 @@
         Natural language processing research under the supervision of
         [Dr. Murat Karakus](https://scholar.google.com/citations?hl=en&user=fGkZEUsAAAAJ&view_op=list_works&sortby=pubdate).
       bullets:
-        - "Co-authored a paper on fine-tuning Turkish LLMs for sentiment and topic analysis of airport reviews (IEEE Access)."
+        - "Co-authored a paper on fine-tuning Turkish LLMs for sentiment and topic analysis of airport reviews (IEEE Access). Our LoRA fine-tuned small open models outperformed larger zero-shot models (F1 0.92 vs 0.90 for sentiment and 0.82 vs 0.60 for topics)."
         - "Took part in writing the funded TUBITAK 1005 (125E350) and Ankara University BAP (FLO-2025-3966) proposals for LLM-based feedback analysis systems."
         - "Worked on the resulting voice-based feedback analysis project."
 
     - title: "Undergraduate Researcher"
       org: "CRADLE Lab, University of Michigan-Flint"
+      logo: "cradle-lab.png"
       url: "https://cradlelab.us"
       location: "Remote"
       dates: "Sep 2023 - Dec 2025"
@@ -43,22 +46,24 @@
         [Dr. Suleyman Uludag](https://scholar.google.com/citations?user=GOzfj9sAAAAJ&hl=en) through regular remote meetings.
       bullets:
         - "Co-authored a journal article on a smart parking system built on SDN and blockchain (JNCA)."
-        - "Formulated parking assignment as a fairness-driven integer optimization problem that is equivalent to parallel job scheduling (NP-hard) and evaluated heuristic solvers for it (local search, branch-and-bound and genetic search)."
+        - "Formulated the parking assignment problem as a fairness-driven integer optimization problem that is equivalent to parallel job scheduling (NP-hard) and implemented and evaluated heuristic solvers for it (local search, branch-and-bound and genetic search)."
 
 - group: "Industry Research Collaborations"
   note: "Through the BILSEN Research Group at Bilkent University under the supervision of Dr. Eray Tuzun."
   entries:
     - title: "Collaboration Lead"
       org: "Turkish Airlines"
+      logo: "turkish-airlines.png"
       url: "https://www.turkishairlines.com/en-int/"
       dates: "Jul 2026 - Present"
       summary: "Leading BILSEN's collaboration with Turkish Airlines on LLM-based software engineering tools that are built for the airline's development environment and evaluated there empirically."
       bullets:
-        - "Developing a Bitbucket plugin that checks every pull request against its linked Jira issue with an LLM and classifies their alignment, which we will evaluate in a three-month mixed-method case study with the airline's developers."
+        - "Developing a Bitbucket plugin that checks every pull request against its linked Jira issue with an LLM and classifies their alignment. We will evaluate it in a three-month mixed-method case study with the airline's developers that measures its agreement with reviewers and how developers perceive its usefulness and trustworthiness."
         - "Contributing to a multi-agent system that autonomously explores the airline's web applications to find GUI bugs and planning its industrial case study with the airline's testers."
 
     - title: "Collaboration Lead"
       org: "Fibabanka"
+      logo: "fibabanka.png"
       url: "https://www.fibabanka.com.tr/en"
       dates: "Jun 2026 - Present"
       summary: "Leading an industrial case study of Filozof, an LLM-based requirement elicitation system developed and deployed by Fibabanka."
@@ -69,6 +74,7 @@
   entries:
     - title: "Research & Development Intern"
       org: "TUBITAK SAGE"
+      logo: "tubitak-sage.png"
       url: "https://www.sage.tubitak.gov.tr/en"
       location: "Ankara, Turkey"
       dates: "Aug 2025 - Oct 2025"
@@ -79,16 +85,18 @@
 
     - title: "Software Engineering Intern"
       org: "OBSS"
+      logo: "obss.png"
       url: "https://obss.tech/en"
       location: "Ankara, Turkey"
       dates: "Jun 2025 - Aug 2025"
       bullets:
         - "Developed an issue tracking system for a project management application with a three-tier architecture."
-        - "Implemented the backend services in Java and Spring and the frontend in React."
-        - "Integrated LDAP authentication and JWT-based authorization for secure access control."
+        - "Implemented the backend services in Java and Spring and the frontend in JavaScript and React."
+        - "Integrated LDAP and Google OAuth 2.0 authentication and JWT-based authorization for secure access control."
 
     - title: "Web Page Administrator (Intern)"
       org: "Ankara University"
+      logo: "ankara-university.png"
       url: "https://www.ankara.edu.tr/en/index"
       location: "Ankara, Turkey"
       dates: "Jan 2024 - Jun 2024"
@@ -97,6 +105,7 @@
 
     - title: "Software Engineering Intern"
       org: "Obrosoft"
+      logo: "obrosoft.png"
       url: "https://obrosoft.com"
       location: "Ankara, Turkey"
       dates: "Feb 2023 - Jun 2023"

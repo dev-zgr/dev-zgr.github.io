@@ -10,7 +10,8 @@ author_profile: true
 {% if group.note %}<p class="cv-group__note">{% include md-inline.html text=group.note %}</p>{% endif %}
 <div class="cv-list">
 {% for e in group.entries %}
-  <div class="cv-entry">
+  <div class="cv-entry{% if e.logo %} cv-entry--logo{% endif %}">
+    {% if e.logo %}<img class="cv-entry__logo" src="{{ '/images/logos/' | append: e.logo | relative_url }}" alt="{{ e.org }} logo" width="64" height="64" loading="lazy">{% endif %}
     <div class="cv-entry__body">
       <div class="cv-entry__head">
         <span class="cv-entry__title">{{ e.title }}</span>
