@@ -23,7 +23,7 @@ site_theme               : "default"
 title                    : "Huseyin Ozgur Kamali"           # shown at the top-left of the menu
 title_separator          : "-"
 name                     : &name "Huseyin Ozgur Kamali"
-description              : &description "Personal academic website of Huseyin Ozgur Kamali, M.Sc. student in Computer Science at Bilkent University working on AI for software engineering and code review."
+description              : &description "Personal academic website of Huseyin Ozgur Kamali, M.Sc. student in Computer Engineering at Bilkent University working on AI for software engineering and code review."
 
 # Public address of the site. When you connect a custom domain, set it in the
 # repository's Settings > Pages > Custom domain and change `url` here to it
@@ -68,7 +68,7 @@ author:
   avatar           : "profile.jpg"                  # file in /images/
   name             : "Huseyin Ozgur Kamali"
   pronouns         :
-  bio              : "M.Sc. Student, Department of Computer Science, Bilkent University"
+  bio              : "M.Sc. Student, Department of Computer Engineering, Bilkent University"
   location         : "Ankara, Turkey"
   employer         : "Bilkent University"
   uri              :
@@ -124,7 +124,7 @@ author:
 # Footer (bottom of every page). The name and email come from `author` above.
 footer:
   affiliation:
-    - "Department of Computer Science"
+    - "Department of Computer Engineering"
     - "Bilkent University"
   address:
     - "Office: EA 505"
