@@ -228,8 +228,12 @@ defaults:
     values:
       layout: single
       author_profile: true
-  # Paper PDFs in /papers/ stay out of the sitemap and are blocked in robots.txt,
-  # so Google Scholar does not index them. They open only from this site.
+  # PDFs in /files/ and /papers/ stay out of the sitemap and are blocked in
+  # robots.txt, so Google Search and Google Scholar do not index them.
+  - scope:
+      path: "files"
+    values:
+      sitemap: false
   - scope:
       path: "papers"
     values:

@@ -8,8 +8,8 @@
 #   status   : optional short note in red, e.g. "Under review", "Major revision"
 #   note     : optional extra note, e.g. "Equal contribution"
 #   links    : list of buttons; `type` picks the icon: pdf, arxiv, doi, code, slides, link
-#              A PDF put on this site gets indexed by Google Scholar. Put a paper PDF only in
-#              /papers/ ("/papers/name.pdf"), which robots.txt hides from crawlers.
+#              Paper PDFs go in /papers/ ("/papers/name.pdf"). robots.txt hides every PDF
+#              on this site from Google Search and Google Scholar.
 
 - year: 2026
   title: "Localizing Tangled Lines: Leveraging Large Language and Decision Models to Detect Unrelated Lines"

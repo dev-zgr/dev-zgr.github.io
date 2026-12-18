@@ -2,9 +2,17 @@
 layout: null
 sitemap: false
 ---
-# Paper PDFs are shared only on this site. Keep them out of
-# Google Search, Google Scholar and other crawlers.
+# Keep every PDF on this site (papers, CV, resume, certificates) out of
+# Google Search and Google Scholar. The pages themselves stay indexed.
+#
+# The two Allow lines are for PDFs that were removed on 2026-12-18. Google must
+# still be able to fetch them and see the 404, so Scholar drops the old
+# entries. Delete these two lines once the entries are gone from Scholar.
 User-agent: *
+Allow: /files/do-agent-skills-improve-agentic-code-review.pdf
+Allow: /files/localizing-tangled-lines.pdf
+Disallow: /*.pdf$
+Disallow: /files/
 Disallow: /papers/
 
 Sitemap: {{ site.url }}/sitemap.xml
