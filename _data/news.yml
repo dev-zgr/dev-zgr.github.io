@@ -2,13 +2,13 @@
 # `text` accepts Markdown links: [text](https://...)
 
 - date: "Nov 2026"
-  text: "Our registered report on [localizing tangled lines with LLMs and decision models](/papers/localizing-tangled-lines.pdf) was submitted to the IEEE SANER 2027 Registered Reports track."
+  text: "Our registered report on localizing tangled lines with LLMs and decision models was submitted to the IEEE SANER 2027 Registered Reports track."
 
 - date: "Nov 2026"
   text: "The TUBITAK 1005 research grant proposal (126E749) on an AI-supported code review platform that I wrote with Dr. Eray Tuzun was accepted (TUBITAK is the Turkish equivalent of the U.S. NSF)."
 
 - date: "Oct 2026"
-  text: "I presented our paper [Do Agent Skills Improve Agentic Code Review?](/papers/do-agent-skills-improve-agentic-code-review.pdf) at the Journal Ahead Workshop (JAWs 2) at ASE 2026 in Munich."
+  text: "I presented our paper *Do Agent Skills Improve Agentic Code Review?* at the Journal Ahead Workshop (JAWs 2) at ASE 2026 in Munich."
 
 - date: "Oct 2026"
   text: "Our paper on fine-tuning LLMs to classify PR-issue alignments received a major revision from Springer Empirical Software Engineering (EMSE)."
