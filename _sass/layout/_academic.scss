@@ -339,3 +339,101 @@ body > #main {
     text-align: center;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Width: the text column uses the space on the right as well, so the gap
+   on the right of the page equals the gap on the left of the photo
+   (the theme kept 2/12 of the width empty for a right sidebar).
+   -------------------------------------------------------------------------- */
+@media (min-width: $large) {
+  .page {
+    padding-right: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Text is justified on every page (paragraphs, bullets, news, other items).
+   -------------------------------------------------------------------------- */
+.page__content p,
+.page__content li {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Entries with a logo (Education, Experience): the logo sits next to the
+   title, organization and dates; the summary and bullets start under the
+   logo and use the full width.
+   -------------------------------------------------------------------------- */
+.cv-entry--logo {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  column-gap: 1.1em;
+  align-items: center;
+}
+
+.cv-entry--logo .cv-entry__body {
+  display: contents;
+}
+
+.cv-entry--logo .cv-entry__logo {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.cv-entry--logo .cv-entry__top {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.page__content .cv-entry--logo .cv-entry__summary,
+.page__content .cv-entry--logo .cv-entry__bullets {
+  grid-column: 1 / -1;
+}
+
+.page__content .cv-entry--logo .cv-entry__summary {
+  margin-top: 0.6em;
+}
+
+.page__content .cv-entry--logo .cv-entry__top + .cv-entry__bullets {
+  margin-top: 0.6em;
+}
+
+/* --------------------------------------------------------------------------
+   Phones and tablets: the contact links are always visible under the name
+   instead of hiding behind the theme's "Follow" button.
+   -------------------------------------------------------------------------- */
+@media (max-width: #{$large - 1px}) {
+  .author__urls-wrapper {
+    display: block;
+    margin-top: 0.75em;
+    cursor: default;
+  }
+
+  .author__urls-wrapper .btn {
+    display: none;
+  }
+
+  .author__urls-wrapper .author__urls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2em 1.2em;
+    position: static;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+    z-index: auto;
+
+    &:before,
+    &:after {
+      display: none;
+    }
+
+    li {
+      white-space: nowrap;
+    }
+  }
+}
