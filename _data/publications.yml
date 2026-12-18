@@ -8,7 +8,8 @@
 #   status   : optional short note in red, e.g. "Under review", "Major revision"
 #   note     : optional extra note, e.g. "Equal contribution"
 #   links    : list of buttons; `type` picks the icon: pdf, arxiv, doi, code, slides, link
-#              Local files go in /files/ and are written as "/files/name.pdf".
+#              Paper PDFs go in /papers/ ("/papers/name.pdf"); that folder is hidden
+#              from search engines and Google Scholar by robots.txt. Other files go in /files/.
 
 - year: 2026
   title: "Localizing Tangled Lines: Leveraging Large Language and Decision Models to Detect Unrelated Lines"
@@ -17,7 +18,7 @@
   status: "Under review"
   links:
     - type: pdf
-      url: "/files/localizing-tangled-lines.pdf"
+      url: "/papers/localizing-tangled-lines.pdf"
 
 - year: 2026
   title: "Do Agent Skills Improve Agentic Code Review?"
@@ -25,7 +26,7 @@
   venue: "JAWs 2 @ ASE'26: 2nd Journal Ahead Workshop, co-located with the IEEE/ACM International Conference on Automated Software Engineering"
   links:
     - type: pdf
-      url: "/files/do-agent-skills-improve-agentic-code-review.pdf"
+      url: "/papers/do-agent-skills-improve-agentic-code-review.pdf"
 
 - year: 2026
   title: "Fine-Tuning Large Language Models to Classify Pull Request-Issue Alignments: Going Beyond Prompting"

@@ -1,0 +1,10 @@
+---
+layout: null
+sitemap: false
+---
+# Paper PDFs are shared only on this site. Keep them out of
+# Google Search, Google Scholar and other crawlers.
+User-agent: *
+Disallow: /papers/
+
+Sitemap: {{ site.url }}/sitemap.xml

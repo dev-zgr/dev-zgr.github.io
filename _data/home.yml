@@ -44,14 +44,14 @@ research_topics:
       - label: "Preprint"
         url: "https://arxiv.org/abs/2605.17548"
       - label: "JAWs 2 @ ASE'26"
-        url: "/files/do-agent-skills-improve-agentic-code-review.pdf"
+        url: "/papers/do-agent-skills-improve-agentic-code-review.pdf"
       - label: "JAWs @ ICSE'26"
   - name: "LLMs for pull request and code change analysis"
     papers:
       - label: "EMSE (major revision)"
         url: "https://arxiv.org/abs/2609.01087"
       - label: "SANER'27 RR (under review)"
-        url: "/files/localizing-tangled-lines.pdf"
+        url: "/papers/localizing-tangled-lines.pdf"
   - name: >-
       Empirical and human-centered industrial case studies, where we evaluate LLM-based tools with the developers
       who use them at [Turkish Airlines](https://www.turkishairlines.com/en-int/) and
