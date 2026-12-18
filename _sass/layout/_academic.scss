@@ -355,7 +355,9 @@ body > #main {
    Text is justified on every page (paragraphs, bullets, news, other items).
    -------------------------------------------------------------------------- */
 .page__content p,
-.page__content li {
+.page__content li,
+.page__content .publication .cv-entry__title,
+.page__content .publication .cv-entry__sub {
   text-align: justify;
   -webkit-hyphens: auto;
   hyphens: auto;
