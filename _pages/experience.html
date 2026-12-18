@@ -11,7 +11,7 @@ author_profile: true
 <div class="cv-list">
 {% for e in group.entries %}
   <div class="cv-entry{% if e.logo %} cv-entry--logo{% endif %}">
-    {% if e.logo %}<img class="cv-entry__logo" src="{{ '/images/logos/' | append: e.logo | relative_url }}" alt="{{ e.org }} logo" width="64" height="64" loading="lazy">{% endif %}
+    {% if e.logo %}<img class="cv-entry__logo" src="{{ '/images/logos/' | append: e.logo | relative_url }}?v={{ site.time | date: '%s' }}" alt="{{ e.org }} logo" width="64" height="64" loading="lazy">{% endif %}
     <div class="cv-entry__body">
       <div class="cv-entry__top">
       <div class="cv-entry__head">
