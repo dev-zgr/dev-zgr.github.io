@@ -402,11 +402,26 @@ body > #main {
   margin-top: 0.6em;
 }
 
+/* bullet markers start at the left edge of the logo */
+.page__content .cv-entry--logo .cv-entry__bullets {
+  padding-left: 1.1em;
+}
+
 /* --------------------------------------------------------------------------
    Phones and tablets: the contact links are always visible under the name
    instead of hiding behind the theme's "Follow" button.
    -------------------------------------------------------------------------- */
 @media (max-width: #{$large - 1px}) {
+  /* the theme's script pads the sidebar by the menu height (inline style),
+     which left a large gap between the menu and the profile on small screens */
+  .sidebar {
+    padding-top: 0 !important;
+  }
+
+  #main {
+    margin-top: 1.5em;
+  }
+
   .author__urls-wrapper {
     display: block;
     margin-top: 0.75em;
